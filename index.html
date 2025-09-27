@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chronova Watch</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">⌚ Chronova Watch</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#profile">Our Profile</a></li>
+          <li><a href="#portofolio">Portofolio</a></li>
+          <li><a href="#contact">Message Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Home / Hero -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1 id="greeting">Halo, Customer Tercinta</h1>
+      <p>Selamat datang di Chronova Watch – waktu Anda, gaya Anda.</p>
+    </div>
+  </section>
+
+  <!-- Our Profile -->
+  <section id="profile" class="container profile">
+    <h2>Our Profile</h2>
+    <p>
+      <strong>Chronova Watch</strong> adalah perusahaan jam tangan yang
+      berfokus pada desain elegan, kualitas presisi, dan teknologi inovatif.
+      Kami menghadirkan jam tangan yang bukan hanya penunjuk waktu,
+      tetapi juga simbol gaya, kepercayaan diri, dan identitas.
+    </p>
+    <div class="visi-misi">
+      <h3>Visi</h3>
+      <p>
+        Menjadi brand jam tangan terkemuka yang menggabungkan estetika,
+        inovasi, dan ketepatan waktu untuk mendukung gaya hidup modern
+        masyarakat global.
+      </p>
+      <h3>Misi</h3>
+      <ul>
+        <li>Menghadirkan jam tangan berkualitas tinggi dengan desain elegan dan tahan lama.</li>
+        <li>Mengintegrasikan teknologi modern dengan sentuhan klasik.</li>
+        <li>Memberikan pelayanan terbaik demi kepuasan pelanggan.</li>
+        <li>Membangun brand yang mampu bersaing global.</li>
+        <li>Mendorong gaya hidup produktif melalui jam tangan stylish.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Portofolio -->
+<section class="portofolio">
+  <h2>Portofolio</h2>
+  <div class="portofolio-items">
+
+    <div class="item">
+      <img src="pict/1.jpg" alt="Chronos Classic">
+      <p>Chronos Classic</p>
+    </div>
+
+    <div class="item">
+      <img src="pict/2.jpg" alt="Chronos Modern">
+      <p>Chronos Modern</p>
+    </div>
+
+    <div class="item">
+      <img src="pict/3.jpg" alt="Chronos Gold">
+      <p>Chronos Gold</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Message Us -->
+  <section id="contact" class="container contact">
+    <h2>Message Us</h2>
+    <form id="contactForm">
+      <label>Nama</label>
+      <input type="text" id="nama" required>
+
+      <label>Tanggal Lahir</label>
+      <input type="date" id="tgl" required>
+
+      <label>Jenis Kelamin</label>
+      <div>
+        <input type="radio" name="gender" value="Laki-laki" checked> Laki-laki
+        <input type="radio" name="gender" value="Perempuan"> Perempuan
+      </div>
+
+      <label>Pesan</label>
+      <textarea id="pesan" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="output" class="output-box"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Created by Chronova Watch</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
