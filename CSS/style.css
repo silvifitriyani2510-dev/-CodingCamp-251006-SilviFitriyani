@@ -1,0 +1,195 @@
+/* Reset & font */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Navbar */
+.navbar { 
+  background: #0b2545; 
+  color: #fff; 
+  padding: 15px 0; 
+  position: sticky; 
+  top: 0; 
+  z-index: 100; 
+}
+.nav-inner { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  width: 90%; 
+  margin: auto; 
+}
+.brand { color: #fff; font-size: 20px; font-weight: bold; text-decoration: none; }
+.nav-list { list-style: none; display: flex; gap: 20px; }
+.nav-list a { color: #fff; text-decoration: none; }
+.nav-list a:hover { text-decoration: underline; }
+
+/* Hero */
+.hero {
+  height: 100vh; 
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 5%;
+  background: url("../pict/banner1.png") no-repeat center top;
+  background-size: cover;
+  background-color: #000;
+  color: white;
+  position: relative;
+  text-align: left;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+
+/* Profile Section */
+.profile { padding: 60px 5%; line-height: 1.8; }
+.profile h2 { text-align: center; margin-bottom: 30px; color: #0b2545; }
+.profile h3 { margin-top: 20px; color: #007bff; }
+
+/* Portofolio */
+/* Portofolio */
+.portofolio { 
+  padding: 60px 5%; 
+  text-align: center; 
+}
+
+.portofolio h2 { 
+  margin-bottom: 30px; 
+  color: #0b2545; 
+}
+
+.portofolio-items { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 30px; 
+}
+
+/* Card */
+.portofolio-items .item { 
+  background: #fff; 
+  padding: 10px; 
+  border-radius: 8px; 
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.08); 
+  border: 2px solid #e0e0e0;    /* bingkai luar */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.portofolio-items .item:hover { 
+  transform: translateY(-5px); 
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15); 
+  border-color: #007bff; 
+}
+
+/* Gambar */
+.portofolio-items img { 
+  width: 100%; 
+  height: 250px;          /* sejajarkan semua tinggi gambar */
+  object-fit: contain;    /* proporsi tidak gepeng */
+  border-radius: 8px; 
+  background: #fafafa;    /* frame belakang gambar */
+  padding: 10px;          /* jarak antara gambar & background */
+  border: 1px solid #ddd; /* bingkai gambar */
+}
+
+/* Teks */
+.portofolio-items p { 
+  margin-top: 12px; 
+  font-weight: bold; 
+  color: #222; 
+  font-size: 16px; 
+  letter-spacing: 0.5px;
+}
+
+
+
+/* Contact */
+.contact { padding: 60px 5%; }
+.contact h2 { text-align: center; margin-bottom: 30px; color: #0b2545; }
+.contact form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 15px; 
+  background: #f9f9f9; 
+  padding: 20px; 
+  border-radius: 12px; 
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.05); 
+  max-width: 500px;
+  margin: auto;
+}
+.contact input, .contact textarea { 
+  padding: 12px; 
+  border: 1px solid #ccc; 
+  border-radius: 6px; 
+}
+.contact button { 
+  background: #007bff; 
+  color: #fff; 
+  padding: 12px; 
+  border: none; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  font-size: 16px; 
+}
+.contact button:hover { background: #0056b3; }
+.output-box { 
+  margin-top: 20px; 
+  padding: 15px; 
+  background: #eef2f7; 
+  border-radius: 10px; 
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+/* Footer */
+.footer { 
+  margin-top: 40px; 
+  text-align: center; 
+  padding: 20px; 
+  background: #0b2545; 
+  color: #fff; 
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    justify-content: center;   
+    text-align: center;        
+    padding: 0 10px;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+}
